@@ -1,0 +1,1 @@
+Just demonstrate git's dynamic branch creations and merging stuff effortlessly.
